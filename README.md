@@ -1,3 +1,5 @@
+![UHN](/resources/logo.jpg)
+
 # universal-hyperball-navigator
 A Navigation Display for traversing the Closed-bound Universe
 
@@ -17,7 +19,7 @@ Secondly, this project is dedicated to ***Srinivasa Ramanujan***, another genius
 
 Thirdly, the project is dedicated to ***Christopher O'Donoghue***, my New Zealand cousin, my favorite anarchist and computer technology scientist and the one who inspired me on this journey.
 
-## A Reference Frame
+## A Reference Grid
 
 From this point onward I'll refer to the ***Closed Bound Universe*** as the **Hyperball**.
 
@@ -31,7 +33,9 @@ The reference grid for the **Hyperball** has the following characteristics
 * **32 Reference Sectors** forming the Faces for the **Reference Volumes**
 * **4 Reference Meridians** each partitioning the **Hyperball** into two halves
 
-This project serves to visualize the **Reference Frame**
+This project serves to visualize the **Reference Grid**
+
+The **Meridian Pupil** serves as the Primary Flight Display (PFD) into the Reference Grid.
 
 The 8 Reference Points are local Euclidian coordinate system origins. Coordinates at each Reference Point are as follows:
 
