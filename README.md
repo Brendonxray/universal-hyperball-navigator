@@ -1,4 +1,4 @@
-![UHN](/resources/logo.jpg)
+![UHN](/resources/logo.pan-ouranos.jpg)
 
 # universal-hyperball-navigator
 A Navigation Display for traversing the Closed-bound Universe
@@ -26,7 +26,7 @@ From this point onward I'll refer to the ***Closed Bound Universe*** as the **Hy
 The reference grid for the **Hyperball** has the following characteristics
 
 * **X, Y, Z, A** the four independent variables
-* **5 Principal Axes**
+* **6 Principal Axes**
 * **8 Reference Points**
 * **16 Reference Volumes** (Each a "Curved Tetrahedron" with orthogonal box corners)
 * **24 Reference Segments** between each **Reference Point**
