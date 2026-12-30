@@ -1,4 +1,6 @@
-# Project Outline
+# Project Outline  
+
+![UHN](/resources/eigth-logo.pan-ouranos.jpg)
 
 ## Purpose
 
