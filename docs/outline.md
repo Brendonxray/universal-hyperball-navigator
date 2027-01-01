@@ -50,4 +50,4 @@ Each Vertex forms a Local Origin in (x, y, z, a)
  / (1, 0, 0, 0)
 a
 ```
-The entire **Reference Grid** for whole **Hyperball** fits intertestingly enough within Two Meridian Pupils, each placed in an Over-Under format in the **Primary Flight Display** for a comprehensive situational view of the Hyperball.
+The entire **Reference Grid** for whole **Hyperball** fits interestingly enough within Two Meridian Pupils, each placed in an Over-Under format in the **Primary Flight Display** for a comprehensive situational view of the Hyperball.
